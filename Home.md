@@ -20,9 +20,8 @@ This guide explains how to manage tokens in Plaid:
 
 ### 3. [Setting Up Google Cloud Project and Enabling APIs](https://github.com/your-repo/wiki)
 - Create a **Google Cloud Project** to manage resources.
-- Enable the following APIs:
-  - **Google Secret Manager API** for securely storing Plaid access tokens.
-  - **Google Tasks API** for automating task creation.
+- Enable **Google Secret Manager API** for securely storing Plaid access tokens.
+- Enable **Google Tasks API** for automating task creation.
   
 ### 4. [Setting Up OAuth 2.0 for Google Apps Script](https://github.com/your-repo/wiki)
 To interact with **Google APIs**, you'll need OAuth 2.0 authorization:
@@ -34,3 +33,10 @@ To interact with **Google APIs**, you'll need OAuth 2.0 authorization:
 - Integrate OAuth 2.0 handling into your **Google Apps Script**.
 - Set up an authorization callback and manage user consent.
 
+### 6. [Setting Up Secret Manager and Script Properties](https://github.com/your-repo/wiki)
+- Store your **Plaid Access Tokens** securely in **Google Secret Manager**.
+- Configure **Google Apps Script Properties** to store other sensitive information.
+
+### 7. [Writing and Deploying Google Apps Script](https://github.com/your-repo/wiki)
+- Write and deploy the **Google Apps Script** to automate task creation and payment tracking.
+- Schedule daily triggers to check your payment activity and update Google Tasks.
