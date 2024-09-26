@@ -39,7 +39,7 @@ To interact with Google APIs securely, you'll need to configure **OAuth 2.0**:
 - Create **OAuth credentials** for your Google Cloud project.
 - Set up **OAuth 2.0** credentials for use in your **Google Apps Script**.
 
-### 5. **[Add OAuth 2.0 to Your Apps Script](https://github.com/eranandg/TrackMyFinances/wiki/5.-Add-OAuth-2.0-to-Your-Apps-Script)**
+### 5. **[Setting and Fetching Access Tokens in Secret Manager](https://github.com/eranandg/TrackMyFinances/wiki/5.-Setting-and-Fetching-Access-Tokens-in-Secret-Manager)**
 
 This section covers integrating **OAuth 2.0** authorization into your Google Apps Script:
 
