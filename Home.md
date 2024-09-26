@@ -31,7 +31,7 @@ In this section, you'll create and configure a **Google Cloud Project**:
 - Enable the **Google Secret Manager API** to securely store **Plaid Access Tokens**.
 - Enable the **Google Tasks API** to automate the creation of tasks based on your financial data.
 
-### 4. **[Setting Up OAuth 2.0 for Google Apps Script](https://github.com/eranandg/TrackMyFinances/wiki/4.-Setting-Up-OAuth-2.0-for-Google-Apps-Script)**
+### 4. **[Configuring Script Properties and Setting Up Access Tokens](https://github.com/eranandg/TrackMyFinances/wiki/4.-Configuring-Script-Properties-and-Setting-Up-Access-Tokens)**
 
 To interact with Google APIs securely, you'll need to configure **OAuth 2.0**:
 
