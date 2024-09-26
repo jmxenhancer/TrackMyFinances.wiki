@@ -2,7 +2,6 @@
 
 Welcome to **TrackMyFinances**, an **open-source project** designed to help you seamlessly track and manage your **financial liabilities**, including **credit card payments** and **balances**. By integrating the **Plaid API**, **Google Tasks**, and **Google Secret Manager** through **Google Apps Script**, this project automates the process of monitoring payments, creating tasks, and tracking your financial obligations across multiple institutions supported by Plaid.
 
----
 
 ## **Step-by-Step Setup Instructions**
 
