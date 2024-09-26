@@ -30,13 +30,10 @@ To interact with **Google APIs**, you'll need OAuth 2.0 authorization:
 - Set up OAuth 2.0 credentials for **Google Apps Script**.
 
 ### 5. [Add OAuth 2.0 to Your Apps Script](https://github.com/your-repo/wiki)
+- Store your **Plaid Access Tokens** securely in **Google Secret Manager**.
 - Integrate OAuth 2.0 handling into your **Google Apps Script**.
 - Set up an authorization callback and manage user consent.
 
-### 6. [Setting Up Secret Manager and Script Properties](https://github.com/your-repo/wiki)
-- Store your **Plaid Access Tokens** securely in **Google Secret Manager**.
-- Configure **Google Apps Script Properties** to store other sensitive information.
-
-### 7. [Writing and Deploying Google Apps Script](https://github.com/your-repo/wiki)
+### 6. [Writing and Deploying Google Apps Script](https://github.com/your-repo/wiki)
 - Write and deploy the **Google Apps Script** to automate task creation and payment tracking.
 - Schedule daily triggers to check your payment activity and update Google Tasks.
